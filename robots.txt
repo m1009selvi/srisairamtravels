@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://srisairamtravels.netlify.app/sitemap.xml
